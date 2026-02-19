@@ -1,0 +1,5 @@
+{
+  "name": "Elysian CRM",
+  "description": "A premium real estate CRM for managing leads with real-time Firestore updates, performance KPIs, and integrated lead notes.",
+  "requestFramePermissions": []
+}
